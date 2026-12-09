@@ -54,7 +54,7 @@ MONA2_ONLY = (15, 26)
 
 # hold-tap の種類ごとに使う自作 behavior（定義は keymap の behaviors にある）
 #   mod-tap         → mt_home（Conductor と同じ tap-preferred / 160ms）
-#   layer-tap       → lt_thumb（balanced / 200ms）。L 長押しのマウスレイヤーだけ lt_mouse
+#   layer-tap       → lt_thumb（hold-preferred / 180ms）。L 長押しのマウスレイヤーだけ lt_mouse
 MOUSE_LAYER = 4
 
 # 変換できない（Conductor 独自ファームの機能）もの

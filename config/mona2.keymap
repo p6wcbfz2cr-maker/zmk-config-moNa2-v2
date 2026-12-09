@@ -37,11 +37,11 @@
 
 / {
     behaviors {
-        /* ===== 長押しキー（CLine46-stable と同じ値） =====
+        /* ===== 長押しキー =====
          * Conductor Studio は Mod-Tap / Layer-Tap の判定を別々に調整できないので、用途ごとに分けた。
          *   mt_home  : 文字キーなどの Mod-Tap（Conductor と同じ tap-preferred / 160ms / quick-tap 0）
-         *   lt_thumb : 親指の Layer-Tap（balanced / 200ms。tap-preferred だと速打ちで
-         *              「親指↓ J↓ J↑ 親指↑」がレイヤーではなく ;j になった＝CLine46 で確認）
+         *   lt_thumb : 親指の Layer-Tap（hold-preferred / 180ms。速打ちで他キーが
+         *              押された時点でレイヤーを有効にする狙い。moNa2 の実機では未確認）
          *   lt_mouse : L 長押しでマウスレイヤー（同じ右手でクリックするので tap-preferred）
          */
         mt_home: mt_home {
@@ -59,8 +59,8 @@
             display-name = "LT Thumb";
             #binding-cells = <2>;
             bindings = <&mo>, <&kp>;
-            flavor = "balanced";
-            tapping-term-ms = <200>;
+            flavor = "hold-preferred";
+            tapping-term-ms = <180>;
         };
 
         lt_mouse: lt_mouse {
