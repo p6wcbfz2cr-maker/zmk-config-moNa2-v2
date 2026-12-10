@@ -41,7 +41,7 @@
          * Conductor Studio は Mod-Tap / Layer-Tap の判定を別々に調整できないので、用途ごとに分けた。
          *   mt_home  : 文字キーなどの Mod-Tap（Conductor と同じ tap-preferred / 160ms / quick-tap 0）
          *   lt_thumb : 親指の Layer-Tap（hold-preferred / 180ms。速打ちで他キーが
-         *              押された時点でレイヤーを有効にする狙い。moNa2 の実機では未確認）
+         *              押された時点でレイヤーを有効にする狙い。moNa2 実機で速打ち・通常入力 OK：2026-12-10、run 48434556101）
          *   lt_mouse : L 長押しでマウスレイヤー（同じ右手でクリックするので tap-preferred）
          */
         mt_home: mt_home {
